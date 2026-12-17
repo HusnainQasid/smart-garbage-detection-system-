@@ -1,0 +1,4 @@
+Repository URL: https://github.com/HusnainQasid/smart-garbage-detection-system-.git
+Final Commit ID: <UPDATE_WITH_FINAL_COMMIT_SHA_BEFORE_DEADLINE>
+Team Leader Registration ID: <REPLACE_WITH_LEADER_REG_ID>
+Submission ZIP Name: AI335L_<LEADER_REG_ID>_Project.zip

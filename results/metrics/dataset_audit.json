@@ -1,0 +1,140 @@
+{
+  "dataset_dir": "C:\\Users\\ail32\\Downloads\\archive\\GARBAGE CLASSIFICATION",
+  "classes": [
+    "BIODEGRADABLE",
+    "CARDBOARD",
+    "GLASS",
+    "METAL",
+    "PAPER",
+    "PLASTIC"
+  ],
+  "splits": {
+    "train": {
+      "num_images": 7324,
+      "num_labels": 7324,
+      "missing_label_count": 0,
+      "orphan_label_count": 0,
+      "corrupt_image_count": 0,
+      "empty_label_count": 0,
+      "invalid_annotation_lines": 10,
+      "invalid_examples": [
+        "biodegradable1465_jpg.rf.6554b314de4df3aed0117f0283e9df7f.txt:L54 out-of-range box (0.412,0.895,0.012,0.000)",
+        "biodegradable1740_jpg.rf.5f00e1157464c17341765a596a148298.txt:L64 out-of-range box (0.256,0.561,0.000,0.043)",
+        "biodegradable1998_jpeg.rf.17921ee65cee3e00f10a24d639dff35b.txt:L261 out-of-range box (0.478,0.476,0.062,0.000)",
+        "biodegradable2012_jpeg.rf.f157a4549b3da5de53b7d15eb8ed051d.txt:L26 out-of-range box (0.225,0.641,0.005,0.000)",
+        "biodegradable366_jpg.rf.09e6cd29dee38feb3b4df80653e5fb0f.txt:L18 out-of-range box (0.441,0.392,0.048,0.000)",
+        "biodegradable419_jpg.rf.3cb6ccbe84af9a0d1a083252e479def4.txt:L32 out-of-range box (0.482,0.155,0.005,0.000)",
+        "biodegradable421_jpg.rf.0d8bc76989848c2d9173e3c49c133867.txt:L94 out-of-range box (0.837,0.575,0.000,0.007)",
+        "cardboard895_jpg.rf.9fe0d5e9a4d71705fa33323a01dcc534.txt:L3 out-of-range box (0.166,0.209,0.000,0.005)",
+        "paper1805_jpeg.rf.3cbe8e415d51c085ff0165a12cea5880.txt:L1 out-of-range box (0.306,0.149,0.000,0.005)",
+        "paper787_jpg.rf.a776cf355b31868a4cfda6ff51850600.txt:L1 out-of-range box (0.950,0.855,0.005,0.000)"
+      ],
+      "within_split_duplicate_hashes": 0,
+      "total_boxes": 51601,
+      "avg_boxes_per_image": 7.045466957946477,
+      "max_boxes_in_image": 358,
+      "multi_object_images": 3740,
+      "top_resolutions": {
+        "416x416": 7324
+      },
+      "boxes_per_class": {
+        "BIODEGRADABLE": 31714,
+        "CARDBOARD": 3385,
+        "GLASS": 5429,
+        "METAL": 3948,
+        "PAPER": 2979,
+        "PLASTIC": 4146
+      },
+      "images_per_class": {
+        "BIODEGRADABLE": 1603,
+        "CARDBOARD": 1053,
+        "GLASS": 1879,
+        "METAL": 1328,
+        "PAPER": 1238,
+        "PLASTIC": 1019
+      }
+    },
+    "valid": {
+      "num_images": 2098,
+      "num_labels": 2098,
+      "missing_label_count": 0,
+      "orphan_label_count": 0,
+      "corrupt_image_count": 0,
+      "empty_label_count": 0,
+      "invalid_annotation_lines": 6,
+      "invalid_examples": [
+        "biodegradable1145_jpg.rf.b9e1cd4bc10c262d5314e200e0589b13.txt:L58 out-of-range box (0.458,0.489,0.000,0.005)",
+        "biodegradable1214_jpg.rf.4eda27606038a69880d17b5b05f0e406.txt:L76 out-of-range box (0.498,0.000,0.995,0.000)",
+        "biodegradable2284_jpeg.rf.7f1b4eeb50bf5f036f56467382ed0a4b.txt:L7 out-of-range box (0.391,0.308,0.076,0.000)",
+        "biodegradable403_jpg.rf.3176385ca1698f60cf504240b5d2a8e1.txt:L43 out-of-range box (0.075,0.964,0.043,0.000)",
+        "biodegradable565_jpg.rf.61a3ff21ce32f361b9289b2667e5aa44.txt:L94 out-of-range box (0.069,0.279,0.050,0.000)",
+        "cardboard1827_jpg.rf.856569da32835c8109724605187526fc.txt:L1 out-of-range box (0.103,0.189,0.000,0.002)"
+      ],
+      "within_split_duplicate_hashes": 0,
+      "total_boxes": 18910,
+      "avg_boxes_per_image": 9.013346043851287,
+      "max_boxes_in_image": 311,
+      "multi_object_images": 1200,
+      "top_resolutions": {
+        "416x416": 2098
+      },
+      "boxes_per_class": {
+        "BIODEGRADABLE": 13632,
+        "CARDBOARD": 1291,
+        "GLASS": 2380,
+        "METAL": 1360,
+        "PAPER": 33,
+        "PLASTIC": 214
+      },
+      "images_per_class": {
+        "BIODEGRADABLE": 676,
+        "CARDBOARD": 438,
+        "GLASS": 805,
+        "METAL": 398,
+        "PAPER": 15,
+        "PLASTIC": 91
+      }
+    },
+    "test": {
+      "num_images": 1042,
+      "num_labels": 1042,
+      "missing_label_count": 0,
+      "orphan_label_count": 0,
+      "corrupt_image_count": 0,
+      "empty_label_count": 0,
+      "invalid_annotation_lines": 1,
+      "invalid_examples": [
+        "paper1430_jpg.rf.4da0e71eab5e1a13f510f439c7d7fd28.txt:L9 out-of-range box (0.054,0.047,0.000,0.006)"
+      ],
+      "within_split_duplicate_hashes": 0,
+      "total_boxes": 3562,
+      "avg_boxes_per_image": 3.418426103646833,
+      "max_boxes_in_image": 119,
+      "multi_object_images": 442,
+      "top_resolutions": {
+        "416x416": 1042
+      },
+      "boxes_per_class": {
+        "BIODEGRADABLE": 49,
+        "CARDBOARD": 20,
+        "GLASS": 0,
+        "METAL": 533,
+        "PAPER": 1375,
+        "PLASTIC": 1585
+      },
+      "images_per_class": {
+        "BIODEGRADABLE": 8,
+        "CARDBOARD": 11,
+        "GLASS": 0,
+        "METAL": 172,
+        "PAPER": 515,
+        "PLASTIC": 354
+      }
+    }
+  },
+  "cross_split_exact_duplicates": {
+    "train_valid": 0,
+    "train_test": 0,
+    "valid_test": 0
+  }
+}

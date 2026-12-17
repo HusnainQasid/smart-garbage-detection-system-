@@ -1,0 +1,31 @@
+# Python & Jupyter
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+.ipynb_checkpoints/
+.pytest_cache/
+
+# Virtual / Conda environments
+.venv/
+venv/
+env/
+
+# Large raw datasets (keep data/sample_images/ tracked!)
+data/raw/
+data/GARBAGE CLASSIFICATION/
+*.zip
+!data/sample_images/*.zip
+
+# Large model checkpoints (>50 MB) - document download links in models/README_MODEL_DOWNLOAD.md
+models/*.keras
+models/*.h5
+models/*.weights.h5
+!models/README_MODEL_DOWNLOAD.md
+
+# OS / IDE
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/

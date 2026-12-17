@@ -1,0 +1,53 @@
+{
+  "variant": "B",
+  "display_name": "Variant B - Higher Capacity (YOLOv8-S)",
+  "preset": "yolo_v8_s_backbone_coco",
+  "seed": 42,
+  "image_size": 416,
+  "batch_size": 4,
+  "learning_rate": 0.0008,
+  "epochs_requested": 2,
+  "epochs_ran": 2,
+  "train_samples": 16,
+  "val_samples": 8,
+  "use_augmentation": true,
+  "load_pretrained_backbone": true,
+  "total_params": 13210546,
+  "checkpoint_path": "C:\\Users\\ail32\\Documents\\semester_project_Deep_learning\\models\\variant_b_yolov8_s.weights.h5",
+  "checkpoint_size_mb": 151.803,
+  "training_seconds": 23.83,
+  "device": "CPU",
+  "tensorflow_version": "2.18.0",
+  "keras_version": "3.7.0",
+  "platform": "Windows-10-10.0.26300-SP0",
+  "history": {
+    "box_loss": [
+      2.659027576446533,
+      2.559973955154419
+    ],
+    "class_loss": [
+      59.43659210205078,
+      60.53888702392578
+    ],
+    "loss": [
+      77.61952209472656,
+      78.87357330322266
+    ],
+    "val_box_loss": [
+      2.4223525524139404,
+      2.524301767349243
+    ],
+    "val_class_loss": [
+      38.30564498901367,
+      110.049072265625
+    ],
+    "val_loss": [
+      61.09199523925781,
+      168.8600616455078
+    ],
+    "learning_rate": [
+      0.0007999999797903001,
+      0.0007999999797903001
+    ]
+  }
+}

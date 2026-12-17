@@ -1,0 +1,53 @@
+{
+  "variant": "A",
+  "display_name": "Variant A - Lightweight (YOLOv8-XS)",
+  "preset": "yolo_v8_xs_backbone_coco",
+  "seed": 42,
+  "image_size": 416,
+  "batch_size": 4,
+  "learning_rate": 0.001,
+  "epochs_requested": 2,
+  "epochs_ran": 2,
+  "train_samples": 16,
+  "val_samples": 8,
+  "use_augmentation": true,
+  "load_pretrained_backbone": true,
+  "total_params": 3536706,
+  "checkpoint_path": "C:\\Users\\ail32\\Documents\\semester_project_Deep_learning\\models\\variant_a_yolov8_xs.weights.h5",
+  "checkpoint_size_mb": 41.175,
+  "training_seconds": 26.0,
+  "device": "CPU",
+  "tensorflow_version": "2.18.0",
+  "keras_version": "3.7.0",
+  "platform": "Windows-10-10.0.26300-SP0",
+  "history": {
+    "box_loss": [
+      2.614729404449463,
+      2.5728187561035156
+    ],
+    "class_loss": [
+      64.21343231201172,
+      82.00389099121094
+    ],
+    "loss": [
+      83.53520202636719,
+      105.72087860107422
+    ],
+    "val_box_loss": [
+      2.380459785461426,
+      2.3993141651153564
+    ],
+    "val_class_loss": [
+      38.25596237182617,
+      38.7346076965332
+    ],
+    "val_loss": [
+      60.95463562011719,
+      61.70088195800781
+    ],
+    "learning_rate": [
+      0.0010000000474974513,
+      0.0010000000474974513
+    ]
+  }
+}
